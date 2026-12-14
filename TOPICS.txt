@@ -1,0 +1,15 @@
+cities-skylines
+cities-skylines-windows
+cities-skylines-offline
+cities-skylines-tool
+cities-skylines-save-editor
+cities-skylines-config-editor
+cities-skylines-profile-manager
+cities-skylines-save-backup
+cities-skylines-save-backup-windows
+cities-skylines-schedule-backups
+cities-skylines-restore-saves
+cities-skylines-compare-file-versions
+cities-skylines-saved-profiles
+cities-skylines-quick-restore
+cities-skylines-comparison-view
